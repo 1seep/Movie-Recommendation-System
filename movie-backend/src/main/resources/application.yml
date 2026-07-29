@@ -1,0 +1,24 @@
+server:
+  port: 8080
+
+# DeepSeek 官方 API（OpenAI 兼容），模型见 https://api-docs.deepseek.com/
+# 生产环境建议用环境变量覆盖密钥：DEEPSEEK_API_KEY、DEEPSEEK_MODEL
+deepseek:
+  api-url: ***
+  api-key: ${****}
+  model: ${DEEPSEEK_MODEL:deepseek-v4-pro}
+
+spring:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/movie_db?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+    username:****
+    password:****
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+  global-config:
+    db-config:
+      id-type: auto

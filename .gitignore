@@ -1,0 +1,13 @@
+# 前端依赖（千万不要上传！体积巨大）
+movie-frontend/node_modules/
+movie-frontend/dist/
+movie-frontend/.env
+movie-frontend/*.log
+
+# 后端编译文件
+movie-backend/target/
+movie-backend/*.log
+
+# 系统缓存文件
+.DS_Store
+Thumbs.db
